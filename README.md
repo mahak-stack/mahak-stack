@@ -3,8 +3,8 @@
 
 Email Me 👉 ✉️ **mahakchoursiya.tech@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on:** frontend technologies
-- 🌱 **I’m currently learning:** HTML-CSS-JS
+- 🔭 **I’m currently working on:** frontend+backend technologies
+- 🌱 **I’m currently learning:** HTML-CSS-JS-PYTHON-FASTAPI
 - 💬 **Ask me about:** Collaboration, Tech Support
 - 📫 **How to reach me:** mahakchoursiya.tech@gmail.com
 - 😄 **Pronouns:** Mahak..
